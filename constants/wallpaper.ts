@@ -1,0 +1,118 @@
+// constants/wallpapers.ts - UPDATED
+import { Category, Wallpaper } from '@/types/wallpaper';
+
+export const CATEGORIES: Category[] = [
+    {
+        id: 'nature',
+        name: 'Nature',
+        description: 'Mountains, Forest and Landscapes',
+        wallpaperCount: 5,
+        imageUri: require('../assets/images/efe7be28d6eaddc02a62ab0678cac24b52b64d69.jpg'),
+    },
+    {
+        id: 'abstract',
+        name: 'Abstract',
+        description: 'Modern Geometric and artistic designs',
+        wallpaperCount: 4,
+        imageUri: require('../assets/images/574fdc1292609023f6298dbb8c3a6cbca937421c.jpg'),
+    },
+    {
+        id: 'urban',
+        name: 'Urban',
+        description: 'Cities, architecture and street',
+        wallpaperCount: 6,
+        imageUri: require('../assets/images/90f4fb511960239d5b852ea2f509f14a44b92d67.jpg'),
+    },
+    {
+        id: 'space',
+        name: 'Space',
+        description: 'Cosmos, planets, and galaxies',
+        wallpaperCount: 3,
+        imageUri: require('../assets/images/42365ba86f35e3e150e11b97f140a6a04d3b5cac.jpg'),
+    },
+    {
+        id: 'minimalist',
+        name: 'Minimalist',
+        description: 'Clean, simple, and elegant',
+        wallpaperCount: 6,
+        imageUri: require('../assets/images/fb45f5ee3609685d53cd41c823248ea3e591b0c9.jpg'),
+    },
+    {
+        id: 'animals',
+        name: 'Animals',
+        description: 'Wildlife and nature photography',
+        wallpaperCount: 4,
+        imageUri: require('../assets/images/d3f0632bc188c3bc7afcbe1ea1531aa839bd5d05.jpg'),
+    },
+];
+
+export const WALLPAPERS: Wallpaper[] = [
+    // Nature wallpapers
+    {
+        id: 'nature1',
+        title: 'Nature 1',
+        name: 'Nature 1',
+        category: 'Nature',
+        categoryId: 'nature',
+        imageUri: require('../assets/images/09f634293b01b61e762ab5ade18fdd009848c8c0.jpg'),
+        tags: ['Nature', 'Ambience', 'Flowers'],
+        description: 'Discover the pure beauty of "Natural Essence" – your gateway to authentic, nature-inspired experiences. Let this unique collection elevate your senses and connect you with the unrefined elegance of the natural world.',
+        isFavorite: false,
+    },
+    {
+        id: 'nature2',
+        title: 'Nature 2',
+        name: 'Nature 2',
+        category: 'Nature',
+        categoryId: 'nature',
+        imageUri: require('../assets/images/dd20b00ab823801736e71dfc3144ba3f24e0ec11.jpg'),
+        tags: ['Nature', 'Mountains', 'Forest'],
+        description: 'Majestic mountain landscapes with towering peaks and pristine forests.',
+        isFavorite: true,
+    },
+    {
+        id: 'nature4',
+        title: 'Nature 4',
+        name: 'Nature 4',
+        category: 'Nature',
+        categoryId: 'nature',
+        imageUri: require('../assets/images/56023c5bb6f28443e287d7f4ee29b4bb94286206.jpg'),
+        tags: ['Nature', 'Sky', 'Clouds'],
+        description: 'Beautiful cloud formations and dramatic skies.',
+        isFavorite: false,
+    },
+    {
+        id: 'nature5',
+        title: 'Nature 5',
+        name: 'Nature 5',
+        category: 'Nature',
+        categoryId: 'nature',
+        imageUri: require('../assets/images/391b10750070361c2c757770fb5617e8524942a2.jpg'),
+        tags: ['Nature', 'Stars', 'Night'],
+        description: 'Starry night skies and celestial wonders.',
+        isFavorite: false,
+    },
+    // Abstract wallpapers
+    {
+        id: 'abstract1',
+        title: 'Abstract 1',
+        name: 'Abstract 1',
+        category: 'Abstract',
+        categoryId: 'abstract',
+        imageUri: 'https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=800',
+        tags: ['Abstract', 'Colorful', 'Modern'],
+        description: 'Modern geometric patterns with vibrant colors.',
+        isFavorite: false,
+    },
+    {
+        id: 'abstract2',
+        title: 'Abstract 2',
+        name: 'Abstract 2',
+        category: 'Abstract',
+        categoryId: 'abstract',
+        imageUri: 'https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=800',
+        tags: ['Abstract', 'Gradient', 'Artistic'],
+        description: 'Beautiful gradient designs and artistic expressions.',
+        isFavorite: false,
+    },
+];
